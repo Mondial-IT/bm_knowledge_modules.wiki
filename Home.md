@@ -1,8 +1,6 @@
 <img src="https://bluemarloc.com/bpiofiles/default_images/logos/mondial-it.nl.png" alt="logo mondial-it.nl">
 
-# BlueMarloc - CMS
-## Drupal 11 - Knowledge Management Platform
-Regards repository version 11.2.5 dec 2025 12:12
+# BlueMarloc - Drupal 11 - SAAS CMS
 
 ___
 ## Knowledge management platform
